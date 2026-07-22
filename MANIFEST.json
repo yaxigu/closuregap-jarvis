@@ -1,0 +1,17 @@
+{
+  "author_metadata": "blank",
+  "contents": [
+    "ALGORITHM.md",
+    "evaluation_protocol.md",
+    "examples",
+    "paper",
+    "src",
+    "tests"
+  ],
+  "created": "2026-07-14",
+  "official_score_claimed": false,
+  "package": "closuregap_jarvis",
+  "paper_standard": "STC-style algorithm-detail upgrade",
+  "slug": "jarvis_closure_gap",
+  "title": "ClosureGap: Uncertainty-Gated Residual Featurization for JARVIS Bandgap Closure"
+}
